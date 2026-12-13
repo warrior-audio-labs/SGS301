@@ -1,0 +1,26 @@
+{
+  "slug": "SGS301",
+  "name": "SGS 301",
+  "version": "2.0.0",
+  "license": "GPL-3.0-or-later",
+  "brand": "Warrior Audio Labs",
+  "author": "Warrior Audio Labs",
+  "authorEmail": "",
+  "authorUrl": "https://github.com/warrior-audio-labs",
+  "pluginUrl": "https://github.com/warrior-audio-labs/SGS301",
+  "manualUrl": "https://github.com/warrior-audio-labs/SGS301",
+  "sourceUrl": "https://github.com/warrior-audio-labs/SGS301",
+  "donateUrl": "",
+  "changelogUrl": "",
+  "modules": [
+    {
+      "slug": "SGS301",
+      "name": "SGS 301",
+      "description": "Analog Complex Oscillator \u2014 sine-core principal oscillator with wavefolder timbre and modulation oscillator, in the Buchla 261e manner, accessible for RackAccess.",
+      "tags": [
+        "Oscillator",
+        "Utility"
+      ]
+    }
+  ]
+}
